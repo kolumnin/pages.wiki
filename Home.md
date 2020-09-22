@@ -1,3 +1,5 @@
 Welcome to the pages wiki!
-[KoluMnIN](http://m.wikipedia.org/wiki/User:KoluMnIN)
+
+KoluMnIN(http://m.wikipedia.org/wiki/User:KoluMnIN)
+
 Lokumnin(https://m.wikidata.org/wiki/User:Lokumnin)
